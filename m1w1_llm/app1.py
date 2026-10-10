@@ -112,10 +112,10 @@ def call_llm(prompt):
 try:
 
     # Load input text from external file
-    text = load_text(TEXT_FILE)
+    input_text = load_text(TEXT_FILE)
 
     print(f"Loaded text from: {TEXT_FILE}")
-    print(f"Characters: {len(text)}")
+    print(f"Characters: {len(input_text)}")
 
 
     # --------------------------------------------------
@@ -124,7 +124,7 @@ try:
 
     summarize_prompt = load_prompt(
         "summarize_v2.txt",
-        text=text
+        text1=input_text
     )
 
     print("\n--- SUMMARIZATION PROMPT ---")
@@ -141,7 +141,7 @@ try:
 
     keyword_prompt = load_prompt(
         "extract_keywords.txt",
-        text=text
+        text=input_text
     )
 
     print("\n--- KEYWORD PROMPT ---")
@@ -159,7 +159,7 @@ try:
 
     headline_prompt = load_prompt(
         "headline.txt",
-        text=text
+        text=input_text
     )
 
     print("\n--- HEADLINE PROMPT ---")

@@ -37,7 +37,7 @@ sudo docker run -d \
     --name ai-workbench \
     --restart unless-stopped \
     -p 8000:8000 \
-    --env-file .env \
+    --env-file ../.env \
     ai-workbench-api
 
 echo ""

@@ -1,0 +1,87 @@
+{
+  "results": [
+    {
+      "id": "cost-overruns",
+      "question": "How is the city protecting taxpayers from cost overruns on the arena?",
+      "answerable": true,
+      "hit_rate": 1.0,
+      "reciprocal_rank": 1.0,
+      "confidence": "high",
+      "faithful": false,
+      "judge_reason": "The sources do not confirm that independent auditors will review the project's finances every quarter with reports published for residents, only that the public contribution is capped and that Council member Diana Prince and Mayor Perry White made statements about the cap; the claim about quarterly independent audits and public reports is unsupported."
+    },
+    {
+      "id": "lawsuit-reason",
+      "question": "Why did a community group sue over the arena budget?",
+      "answerable": true,
+      "hit_rate": 1.0,
+      "reciprocal_rank": 1.0,
+      "confidence": "high",
+      "faithful": false,
+      "judge_reason": "The sources do not mention the name 'Riverside Neighbors Coalition' as the suing group, nor do they specify the number of council members attending the briefing or the exact timing of the briefing relative to the vote as stated in the answer."
+    },
+    {
+      "id": "case-number",
+      "question": "24-CV-1099",
+      "answerable": true,
+      "hit_rate": 1.0,
+      "reciprocal_rank": 1.0,
+      "confidence": "high",
+      "faithful": true,
+      "judge_reason": "All factual claims about the lawsuit, the coalition's allegations, the city attorney's response, Council member Diana Prince's statement, and the expected hearing timeline are directly supported by the arena-lawsuit-filed.md source."
+    },
+    {
+      "id": "mayor-statement",
+      "question": "What does the mayor say about the arena budget?",
+      "answerable": true,
+      "hit_rate": 1.0,
+      "reciprocal_rank": 1.0,
+      "confidence": "high",
+      "faithful": false,
+      "judge_reason": "The answer includes details about independent quarterly audits, public report publication, repayment through arena revenues and parking surcharge, and a support fund for small businesses that are not fully supported or explicitly stated in the provided sources."
+    },
+    {
+      "id": "transit-funding",
+      "question": "Are officials arguing about paying for buses and trains ahead of the fall vote?",
+      "answerable": true,
+      "hit_rate": 0.0,
+      "reciprocal_rank": 0.0,
+      "confidence": "low",
+      "faithful": null,
+      "judge_reason": null
+    },
+    {
+      "id": "jobs-impact",
+      "question": "What do local businesses think about the arena's promised jobs?",
+      "answerable": true,
+      "hit_rate": 1.0,
+      "reciprocal_rank": 1.0,
+      "confidence": "high",
+      "faithful": true,
+      "judge_reason": "All claims about local business opinions, job numbers, concerns about disruptions, community benefits agreement, and city actions are directly supported by the provided sources."
+    },
+    {
+      "id": "multi-hop-conflict",
+      "question": "Which officials who voted for the arena budget have also previously worked with the stadium's developer?",
+      "answerable": false,
+      "hit_rate": null,
+      "reciprocal_rank": null,
+      "confidence": "high",
+      "faithful": null,
+      "judge_reason": null
+    },
+    {
+      "id": "out-of-corpus",
+      "question": "How is the city handling the recent water main break on Elm Street?",
+      "answerable": false,
+      "hit_rate": null,
+      "reciprocal_rank": null,
+      "confidence": "low",
+      "faithful": null,
+      "judge_reason": null
+    }
+  ],
+  "hit_rate": 0.8333333333333334,
+  "mrr": 0.8333333333333334,
+  "faithfulness": 0.4
+}

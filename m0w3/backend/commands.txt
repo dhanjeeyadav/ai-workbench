@@ -2,10 +2,9 @@
 url http://localhost:8000/health
 
 2. Summarize:
-curl -X post http://localhost:8000/summarize \
+curl -X post http://l3.108.191.64:8000/summarize \
 -H "Content-Type: application/json" \
--d '{"text":"Docker packages an application with everything it needs so it runs the same on any machine."}
-{"task": "summarize","result":"- Docker packages application with all necessary components. \n- Ensures consistent operation across different machines.\n- Simplifies application development and environment setup.","model","gpt-4.1-mini","tokens_used":72}'
+-d '{"text":"Docker packages an application with everything it needs so it runs the same on any machine."}'
 
 3. Remove docker image
 docker rm -f workbench
